@@ -8,7 +8,6 @@
     <link rel="icon" type="image/x-icon" href="/assets/logo.png">
 <link href="/style.css" rel="stylesheet" type="text/css" />
 <script src="/assets/js/preline.js"></script>
-<script async src="https://track.c2coder.eu/static/track.js"></script>
 
 <link rel="stylesheet" href="/assets/css/font-awesome-6.4.1.css">
     <title>Film Křižáci</title>
@@ -219,10 +218,22 @@
                         Github</p>
                 </a>
                 <p class="py-2 text-gray-300 hover:text-gray-400 font-medium">da.mares.archive@gmail.com</p>
+                <button type="button" id="cookies" class="text-sm text-gray-400 hover:text-gray-300">Cookies</button>
             </div>
         </div>
     </div>
 </footer>
+
+<div id="consent" hidden class="fixed bottom-4 inset-x-4 z-50">
+    <div class="mx-auto max-w-xl flex flex-col sm:flex-row items-center gap-3 p-4 bg-gray-800 text-gray-300 text-sm border border-gray-700 rounded-lg shadow-md">
+        <span class="flex-grow">Analytické cookies ukazují, jak se web používá.</span>
+        <div class="flex gap-2">
+            <button type="button" id="consent_no" class="px-3 py-1 rounded-md border border-gray-600 hover:bg-gray-700">Odmítnout</button>
+            <button type="button" id="consent_yes" class="px-3 py-1 rounded-md bg-blue-600 text-white hover:bg-blue-700">Přijmout</button>
+        </div>
+    </div>
+</div>
+<script src="/assets/js/analytics.js" defer></script>
 </body>
 
 </html>
