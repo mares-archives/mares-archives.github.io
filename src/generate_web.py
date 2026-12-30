@@ -19,6 +19,7 @@ class GenerateWeb:
         info: list[dict],
         materials: list[list[str]],
         transcripts: list[list[str]],
+        sources: list[Union[str, None]],
         build_dir: str = "build",
         template_dir: path = "templates",
         static_dir: path = "static",
@@ -29,6 +30,7 @@ class GenerateWeb:
         self.info = info
         self.materials = materials
         self.transcripts = transcripts
+        self.sources = sources
 
         self.static_dir = static_dir
         self.template_dir = template_dir
@@ -64,6 +66,12 @@ class GenerateWeb:
                 "showHeader": False,
                 "external": False,
             },
+            "RefSource": {
+                "path": "ref/{}/source/index.html",
+                "link": "ref/{}/source/",
+                "showHeader": False,
+                "external": False,
+            },
         }
 
         self.env.globals["paths"] = self.paths
@@ -74,6 +82,7 @@ class GenerateWeb:
         self.generate_ref_detail()
 
         self.generate_ref_materials()
+        self.generate_ref_sources()
 
         if self.compile_tailwind:
             self.compile_tailwind_css()
@@ -143,7 +152,7 @@ class GenerateWeb:
         )
 
     def generate_ref_detail(self):
-        for info in self.info:
+        for info, source in zip(self.info, self.sources):
             film_list = [films for films in info["films"]]
             film_lens = [info["films"][f]["length"] for f in film_list]
             speedrun_film_lens = [
@@ -168,7 +177,17 @@ class GenerateWeb:
 
             info["films"] = info["films"].values()
 
-            self.render_page("refDetail.html", path_ref, info=info)
+            self.render_page("refDetail.html", path_ref, info=info, has_source=bool(source))
+
+    def generate_ref_sources(self):
+        for info, source in zip(self.info, self.sources):
+            if source:
+                self.render_page(
+                    "refSource.html",
+                    self.paths.get("RefSource").get("path").format(info["id"]),
+                    info=info,
+                    source=source,
+                )
 
     def generate_ref_materials(self):
         def conv_md_ds(i: int, data: str) -> str:

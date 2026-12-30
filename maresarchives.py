@@ -77,10 +77,16 @@ def generate(
         for folder in folder_list
     ]
 
+    sources = []
+    for folder in folder_list:
+        file = os.path.join(input_db, folder, "source.md")
+        sources.append(open(file, "r").read() if path.exists(file) else None)
+
     generate_web = GenerateWeb(
         info,
         materials,
         transcripts,
+        sources,
         build_dir,
         path.abspath(template_dir),
         static_dir,

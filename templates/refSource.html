@@ -1,0 +1,18 @@
+{% set title = "Source for " + info.name %}
+{% extends "base.html" %}
+{% block content %}
+<div class="mx-2">
+    <div class="p-4 dark:bg-gray-800 bg-white rounded-lg shadow-md">
+        <button id="copy" class="mb-4 px-4 py-2 bg-blue-900 text-white font-bold rounded-lg">Kopírovat</button>
+        <pre id="source" class="whitespace-pre-wrap break-words font-sans dark:text-gray-300 text-gray-600">{{source}}</pre>
+    </div>
+    <script>
+        const button = document.getElementById('copy');
+        button.onclick = async () => {
+            await navigator.clipboard.writeText(document.getElementById('source').textContent);
+            button.textContent = 'Zkopírováno';
+            setTimeout(() => button.textContent = 'Kopírovat', 1500);
+        };
+    </script>
+</div>
+{% endblock %}
