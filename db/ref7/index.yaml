@@ -1,10 +1,13 @@
 id: R7
-name: Trilogie Ohněm a mečem, Potopa, Pan Wolodyjowksi
+name: Trilogie Ohněm a mečem, Potopa, Pan Wolodyjowski
+name_en: Trilogy With Fire and Sword, The Deluge, Colonel Wolodyjowski
 description: Nejdelší referát, nám dal 11 dní...
+description_en: The longest referat, he gave us 11 days...
 
 films:
   F1:
     name: Ohněm a mečem
+    name_en: With Fire and Sword
     link: https://www.youtube.com/watch?v=zBVw1dc4OCw
     google_link: https://drive.google.com/file/d/1pXWvHYcN3DnELO3wpcjLcPDec-tPs8V0/view?usp=drive_link
     length: "3:14:27" # hh:mm:ss
@@ -13,6 +16,7 @@ films:
     speedrun_length: "2:18:1" # hh:mm:ss
   F2:
     name: Potopa 1/2
+    name_en: The Deluge 1/2
     link: https://www.youtube.com/watch?v=GhylSmcnmaI
     google_link: https://drive.google.com/file/d/1KzqfzsYl97MmBKrWJQrJH7_G_Tw6o0D-/view?usp=drive_link
     length: "2:27:44" # hh:mm:ss
@@ -21,6 +25,7 @@ films:
     speedrun_length: "1:46:0" # hh:mm:ss
   F3:
     name: Potopa 2/2
+    name_en: The Deluge 2/2
     link: https://www.youtube.com/watch?v=Be3bCFWFcD4
     google_link: https://drive.google.com/file/d/1DMuveOWTqSunKJwu2jsd5U9Yxx9SsvDc/view?usp=drive_link
     length: "2:08:08" # hh:mm:ss
@@ -29,6 +34,7 @@ films:
     speedrun_length: "1:10:48" # hh:mm:ss
   F4:
     name: Pan Wolodyjowski
+    name_en: Colonel Wolodyjowski
     link: https://www.youtube.com/watch?v=F3wVTtoCCS8
     google_link: https://drive.google.com/file/d/1yTtt7yRhoKdO-Ug3GN0LDFwBc5OH9qMB/view?usp=drive_link
     length: "2:28:24" # hh:mm:ss

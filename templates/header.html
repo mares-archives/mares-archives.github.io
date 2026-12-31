@@ -2,14 +2,15 @@
     <nav
         class="mt-2 mx-2 py-1 pl-4 pr-4 md:pr-6 md:h-20 relative w-full border rounded-[16px] md:rounded-[26px] md:flex md:items-center md:justify-between  bg-gray-800 border-gray-700">
         <div class="flex items-center justify-between">
-            <a class="inline-flex items-center gap-x-2 text-xl font-semibold dark:text-white w-100"
-                href="/{{paths['/']['link']}}">
+            <a class="inline-flex items-center gap-x-2 text-xl font-semibold text-white w-100"
+                href="{{ root }}">
                 <img class="w-12 h-auto" src="/assets/logo.png" alt="Logo">
                 <div class="hover:text-blue-600">
                     Mares archives
                 </div>
             </a>
-            <div class="md:hidden">
+            <div class="md:hidden flex items-center gap-x-4">
+                <a class="font-medium text-gray-400 hover:text-gray-500" href="{{ '/en/' if lang == 'cs' else '/' }}{{ page_url }}" hreflang="{{ 'en' if lang == 'cs' else 'cs' }}">{{ 'English' if lang == 'cs' else 'Česky' }}</a>
                 <button type="button"
                     class="hs-collapse-toggle p-2 inline-flex justify-center items-center gap-2 rounded-full border font-medium bg-white text-gray-700 shadow-sm align-middle hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-blue-600 transition-all text-sm dark:bg-slate-900 dark:hover:bg-slate-800 dark:border-gray-700 dark:text-gray-400 dark:hover:text-white dark:focus:ring-offset-gray-800"
                     data-hs-collapse="#navbar-collapse-with-animation" aria-controls="navbar-collapse-with-animation"
@@ -40,8 +41,8 @@
                 {% if value.showHeader %}
                 {% if not external %}
                 <a class="font-medium md:py-4 {% if active_link %}text-blue-600{% else %}text-gray-500 hover:text-gray-400{% endif %} dark:text-gray-400 hover:text-gray-500"
-                    href="/{{ key.lower() }}" {% if active_link %}aria-current="page" {% endif %}>
-                    {{ key }}
+                    href="{{ root }}{{ value.link }}" {% if active_link %}aria-current="page" {% endif %}>
+                    {{ t[key.lower()] }}
                 </a>
                 {% else %}
                 <div
@@ -54,6 +55,7 @@
                 {% endif %}
                 {% endif %}
                 {% endfor %}
+                <a class="font-medium hidden md:block md:py-4 text-gray-400 hover:text-gray-500" href="{{ '/en/' if lang == 'cs' else '/' }}{{ page_url }}" hreflang="{{ 'en' if lang == 'cs' else 'cs' }}">{{ 'English' if lang == 'cs' else 'Česky' }}</a>
 
             </div>
         </div>

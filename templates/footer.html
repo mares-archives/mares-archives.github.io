@@ -4,7 +4,7 @@
         <div class="flex flex-col md:flex-row justify-between items-center">
             <div class="text-center  text-gray-300">
                 <h5 class="text-lg font-semibold">mares-archives</h5>
-                <p class="py-2">© Mares Archives mantainers - All rights reserved.</p>
+                <p class="py-2">© Mares Archives mantainers - {{ t.rights }}</p>
             </div>
             <div class="flex flex-col items-center text-center  text-gray-300">
                 <a href="https://github.com/mares-archives" target="_blank" class="flex flex-row">
@@ -25,10 +25,10 @@
 
 <div id="consent" hidden class="fixed bottom-4 inset-x-4 z-50">
     <div class="mx-auto max-w-xl flex flex-col sm:flex-row items-center gap-3 p-4 bg-gray-800 text-gray-300 text-sm border border-gray-700 rounded-lg shadow-md">
-        <span class="flex-grow">Analytické cookies ukazují, jak se web používá.</span>
+        <span class="flex-grow">{{ t.cookies }}</span>
         <div class="flex gap-2">
-            <button type="button" id="consent_no" class="px-3 py-1 rounded-md border border-gray-600 hover:bg-gray-700">Odmítnout</button>
-            <button type="button" id="consent_yes" class="px-3 py-1 rounded-md bg-blue-600 text-white hover:bg-blue-700">Přijmout</button>
+            <button type="button" id="consent_no" class="px-3 py-1 rounded-md border border-gray-600 hover:bg-gray-700">{{ t.reject }}</button>
+            <button type="button" id="consent_yes" class="px-3 py-1 rounded-md bg-blue-600 text-white hover:bg-blue-700">{{ t.accept }}</button>
         </div>
     </div>
 </div>

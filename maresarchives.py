@@ -65,7 +65,7 @@ def generate(
     materials = [
         [
             open(os.path.join(input_db, folder, "materials", file), "r").read()
-            for file in os.listdir(os.path.join(input_db, folder, "materials"))
+            for file in sorted(os.listdir(os.path.join(input_db, folder, "materials")))
         ]
         for folder in folder_list
     ]

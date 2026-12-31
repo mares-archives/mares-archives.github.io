@@ -1,9 +1,11 @@
 id: R3
 name: Film Romulus a Remus
+name_en: Film Romulus and Remus
 
 films:
   F1:
     name: Romulus a Remus
+    name_en: Romulus and Remus
     link: https://www.youtube.com/watch?v=QBrPH3txhlE
     google_link: https://drive.google.com/file/d/1K8AxjPVm2EleMOx-Mls74VlRKOhyKUIS/view?usp=drive_link
     length: "1:44:25" # hh:mm:ss

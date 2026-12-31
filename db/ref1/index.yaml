@@ -1,10 +1,13 @@
 id: R1
 name: Film Boj o oheň
+name_en: Film Quest for Fire
 description: Necelé dvě hodiny random zvuků
+description_en: Not quite two hours of random noises
 
 films:
   F1:
     name: Boj o oheň
+    name_en: Quest for Fire
     link: https://www.youtube.com/watch?v=B65lYWSqwJM
     google_link: https://drive.google.com/file/d/1fbr9sn0jm3dnTQTmuHfhyJhAa2zriVA3/view?usp=drive_link
     length: "1:35:47" # hh:mm:ss

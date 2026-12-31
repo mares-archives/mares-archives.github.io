@@ -1,9 +1,11 @@
 id: R2
 name: Trilogie Osada Havranů, Na Veliké řece, Volání rodu
+name_en: Trilogy Settlement of Crows, On the Great River, Call of the Tribe
 
 films:
   F1:
     name: Osada Havranů
+    name_en: Settlement of Crows
     link: https://www.youtube.com/watch?v=M_Y4cPrXgts
     google_link: https://drive.google.com/file/d/1eSfutpOxZZhNxp7vivPgXQ17KPtWP8-D/view?usp=drive_link
     length: "1:05:35" # hh:mm:ss
@@ -12,6 +14,7 @@ films:
     speedrun_length: "0:37:53" # hh:mm:ss
   F2: 
     name: Na Veliké řece
+    name_en: On the Great River
     link: https://www.youtube.com/watch?v=1PSLv1PPUPA
     google_link: https://drive.google.com/file/d/1d67UVGuk5Sflk5AWI8cMQeyJeKXWNbV1/view?usp=drive_link
     length: "1:05:07" # hh:mm:ss
@@ -20,6 +23,7 @@ films:
     speedrun_length: "0:43:46" # hh:mm:ss
   F3:
     name: Volání rodu
+    name_en: Call of the Tribe
     link: https://www.youtube.com/watch?v=wd6BLQs_PJM
     google_link: https://drive.google.com/file/d/11lJ9dYa_TX1bZpR11Cz7c4WZJCm1HqY4/view?usp=drive_link
     length: "1:05:18" # hh:mm:ss

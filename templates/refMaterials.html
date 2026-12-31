@@ -1,33 +1,61 @@
-{% set title = "Materials for " + info.name %}
+{% set title = t.materials + " - " + info.name %}
 {% extends "base.html" %}
+
+{% macro row(name, note, icon, id="") %}
+<details {% if id %}id="{{ id }}"{% endif %} class="group min-w-0 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800">
+    <summary class="flex items-center gap-4 p-4 cursor-pointer list-none">
+        <span class="w-8 shrink-0">
+            {% if icon == "list" %}
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M64 80c-8.8 0-16 7.2-16 16V416c0 8.8 7.2 16 16 16H512c8.8 0 16-7.2 16-16V96c0-8.8-7.2-16-16-16H64zM0 96C0 60.7 28.7 32 64 32H512c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V96zm96 64a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm104 0c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm0 96c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm0 96c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm-72-64a32 32 0 1 1 0-64 32 32 0 1 1 0 64zM96 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z" /></svg>
+            {% else %}
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16H224v80c0 17.7 14.3 32 32 32h80V448c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3L274.7 18.7C262.7 6.7 246.5 0 229.5 0H64zm56 256c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120z" /></svg>
+            {% endif %}
+        </span>
+        <span class="text-lg font-bold">{{ name }}</span>
+        <span class="ml-auto text-sm dark:text-gray-400 text-gray-500">{{ note }}</span>
+        <svg class="w-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" /></svg>
+    </summary>
+    <div class="px-4 pb-4">{{ caller() }}</div>
+</details>
+{% endmacro %}
+
 {% block content %}
 <div class="mx-2">
-    <div id="materials" class="grid grid-cols-1 gap-2">
-        {% for md_material in md_materials %}
-        <div class=" p-4 flex flex-col w-full min-w-0 overflow-x-auto dark:bg-gray-800 bg-white rounded-lg shadow-md">
-            <div class="dark:text-gray-300 text-gray-600 overflow-x-auto">
-                {{md_material | safe}}
-            </div>
-        </div>
+    <a class="block p-4 mb-2 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800 text-xl font-bold"
+        href="{{ root }}{{ paths['Ref']['link'].format(info.id) }}">{{ info.name }}</a>
+
+    {% set czech = ", " ~ t.only_czech if t.only_czech else "" %}
+    {% if source %}
+    {% call row(t.source, source_words ~ " " ~ t.words ~ czech, "list", "source") %}
+    <button id="copy" type="button" class="mb-4 px-4 py-2 bg-blue-900 hover:bg-blue-800 text-white font-bold rounded-lg">{{ t.copy_label }}</button>
+    <textarea id="source_text" hidden>
+{{ source }}</textarea>
+    <div class="md" lang="cs">{{ source_html | safe }}</div>
+    {% endcall %}
+    {% endif %}
+
+    <div id="referats" class="mt-2 grid grid-cols-1 gap-2">
+        {% for referat in referats %}
+        {% call row(t.referat ~ " " ~ referat.number, referat.words ~ " " ~ t.words ~ czech, "file") %}
+        <div class="md" lang="cs">{{ referat.html | safe }}</div>
+        {% endcall %}
         {% endfor %}
     </div>
     <script>
-        function shuffleDivs() {
-            const parent = document.getElementById('materials');
-            const children = Array.from(parent.children);
-
-            for (let i = children.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [children[i], children[j]] = [children[j], children[i]];
-            }
-            for (let i = children.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [children[i], children[j]] = [children[j], children[i]];
-            }
-
-            children.forEach(child => parent.appendChild(child));
+        const parent = document.getElementById('referats');
+        const children = Array.from(parent.children);
+        for (let i = children.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [children[i], children[j]] = [children[j], children[i]];
         }
-        window.onload = shuffleDivs;
+        parent.append(...children);
+
+        const button = document.getElementById('copy');
+        if (button) button.onclick = async () => {
+            await navigator.clipboard.writeText(document.getElementById('source_text').value);
+            button.textContent = '{{ t.copied }}';
+            setTimeout(() => button.textContent = '{{ t.copy_label }}', 1500);
+        };
     </script>
 </div>
 {% endblock %}

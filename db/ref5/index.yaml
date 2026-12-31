@@ -1,9 +1,11 @@
 id: R5
 name: Trilogie Jan Hus, Jan Žižka, Proti všem
+name_en: Trilogy Jan Hus, Jan Žižka, Against All
 
 films:
   F1:
     name: Jan Hus
+    name_en: Jan Hus
     link: https://www.youtube.com/watch?v=z1ZBOqz6CD0
     google_link: https://drive.google.com/file/d/1zYBADlPeet6bvV3hAMIhrLIFybX667s2/view?usp=drive_link
     length: "1:54:55" # hh:mm:ss
@@ -12,6 +14,7 @@ films:
     speedrun_length: "1:16:38" # hh:mm:ss
   F2:
     name: Jan Žižka
+    name_en: Jan Žižka
     link: https://www.youtube.com/watch?v=t3BkPrsNDrI
     google_link: https://drive.google.com/file/d/1TG3SPNZJ-6GYgiqJyAhOt0bh55OdSz5D/view?usp=sharing
     length: "1:40:59" # hh:mm:ss
@@ -20,6 +23,7 @@ films:
     speedrun_length: "0:46:20" # hh:mm:ss
   F3:
     name: Proti všem
+    name_en: Against All
     link: https://www.youtube.com/watch?v=jcT-GZrDI0s
     google_link: https://drive.google.com/file/d/1Dy41PhyIZR57ZTIYHTD__OYqpwTD7afK/view?usp=drive_link
     length: "1:49:33" # hh:mm:ss

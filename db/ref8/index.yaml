@@ -1,11 +1,15 @@
 id: R8
-name: Film Kladivo na čarodejnice
+name: Film Kladivo na čarodějnice
+name_en: Film Witchhammer
 description: Nejlepší film podle Mareše
+description_en: The best film according to Mareš
 
 films:
   F1:
-    name: Kladivo na čarodejnice
+    name: Kladivo na čarodějnice
+    name_en: Witchhammer
     comment: "Varování: Porno"
+    comment_en: "Warning: Porn"
     link: https://www.youtube.com/watch?v=SXj6uh2U98A
     google_link: https://drive.google.com/file/d/1t-Appmqu5KeWwFAtmmWHQCbzg1EQF4d1/view?usp=drive_link
     length: "1:42:24" # hh:mm:ss

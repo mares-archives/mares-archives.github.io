@@ -1,9 +1,11 @@
 id: R4
-name: Film Břetistlav a Jitka
+name: Film Břetislav a Jitka
+name_en: Film Břetislav and Jitka
 
 films:
   F1:
     name: Břetislav a Jitka
+    name_en: Břetislav and Jitka
     link: https://www.ceskatelevize.cz/porady/134851-bretislav-a-jitka/
     google_link: https://drive.google.com/file/d/1NI5QQeGl_dJ3tMnMUZcYq-O-bXlose7p/view?usp=drive_link
     length: "1:16:47" # hh:mm:ss

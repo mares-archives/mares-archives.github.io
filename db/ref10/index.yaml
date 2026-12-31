@@ -1,9 +1,11 @@
 id: R10
 name: Trilogie Dny zrady, Sokolovo, Osvobození Prahy
+name_en: Trilogy Days of Betrayal, Sokolovo, The Liberation of Prague
 
 films:
   F1:
     name: Dny zrady 1/2
+    name_en: Days of Betrayal 1/2
     link: https://www.youtube.com/watch?v=rN9tao8cJWA
     google_link: https://drive.google.com/file/d/1OUvhXjDzHuV_H78Ss2-kLxYqDY7-iLBs/view?usp=drive_link
     length: "1:46:00" # hh:mm:ss
@@ -12,6 +14,7 @@ films:
     speedrun_length: "1:06:30" # hh:mm:ss
   F2:
     name: Dny zrady 2/2
+    name_en: Days of Betrayal 2/2
     link: https://www.youtube.com/watch?v=Y41shiPmwtc
     google_link: https://drive.google.com/file/d/1v5n7Efh0h8JmT26blUU1nSJSwYQIrhPC/view?usp=drive_link
     length: "1:31:46" # hh:mm:ss
@@ -20,6 +23,7 @@ films:
     speedrun_length: "1:03:55" # hh:mm:ss
   F3:
     name: Sokolovo
+    name_en: Sokolovo
     link: https://www.youtube.com/watch?v=SzXrbrI3sGc
     google_link: https://drive.google.com/file/d/1FyStFuInSdXiN3uLypkuL18i4ulZuU_3/view?usp=drive_link
     length: "2:07:04" # hh:mm:ss
@@ -28,6 +32,7 @@ films:
     speedrun_length: "1:24:44" # hh:mm:ss
   F4:
     name: Osvobození Prahy 1/2
+    name_en: The Liberation of Prague 1/2
     link: https://www.youtube.com/watch?v=igoNUhgKqAo
     google_link: https://drive.google.com/file/d/1rt8b3DyUVdM1kMpquJFtFfuUQC-d5T6v/view?usp=drive_link
     length: "1:08:14" # hh:mm:ss
@@ -36,6 +41,7 @@ films:
     speedrun_length: "0:50:59" # hh:mm:ss
   F5:
     name: Osvobození Prahy 2/2
+    name_en: The Liberation of Prague 2/2
     link: https://www.youtube.com/watch?v=kjq_FA6CCbg
     google_link: https://drive.google.com/file/d/1L_XpNAntZU_yy2-Valk1Tg3bdx_qp3kc/view?usp=drive_link
     length: "1:10:00" # hh:mm:ss

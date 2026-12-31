@@ -1,3 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.md { @apply dark:text-gray-300 text-gray-600 break-words; }
+.md h1 { @apply mt-6 mb-2 text-xl font-bold dark:text-white text-gray-800; }
+.md h2 { @apply mt-4 mb-1 text-lg font-bold dark:text-white text-gray-800; }
+.md h1:first-child { @apply mt-0; }
+.md p { @apply mb-3; }
+.md ul { @apply mb-3 pl-6 list-disc; }
+.md ol { @apply mb-3 pl-8 list-decimal; }
+.md li { @apply mb-1; }
+summary::-webkit-details-marker { display: none; }

@@ -1,9 +1,11 @@
 id: R6
 name: Film Křižáci
+name_en: Film Knights of the Teutonic Order
 
 films:
   F1:
     name: Křižáci
+    name_en: Knights of the Teutonic Order
     link: https://www.youtube.com/watch?v=E6mcyhfzqg0
     google_link: https://drive.google.com/file/d/14QIZmz1eNwhKMGV8s7CmwztaoWMHRqgT/view?usp=drive_link
     length: "2:44:31" # hh:mm:ss

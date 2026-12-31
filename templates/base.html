@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang }}">
 
 <head class="bg-gray-200">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {% include 'includes.html' %}
+    <link rel="alternate" hreflang="cs" href="https://mares-archives.github.io/{{ page_url }}">
+    <link rel="alternate" hreflang="en" href="https://mares-archives.github.io/en/{{ page_url }}">
     <title>{{ title }}</title>
 </head>
 
