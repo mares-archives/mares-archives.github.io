@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 
 <head class="bg-gray-200">
     <meta charset="UTF-8">
@@ -10,7 +10,9 @@
 <script src="/assets/js/preline.js"></script>
 
 <link rel="stylesheet" href="/assets/css/font-awesome-6.4.1.css">
-    <title>Materials for Film Romulus a Remus</title>
+    <link rel="alternate" hreflang="cs" href="https://mares-archives.github.io/ref/R3/materials/">
+    <link rel="alternate" hreflang="en" href="https://mares-archives.github.io/en/ref/R3/materials/">
+    <title>Podklady - Film Romulus a Remus</title>
 </head>
 
 <body class="flex flex-col min-h-screen">
@@ -18,14 +20,15 @@
     <nav
         class="mt-2 mx-2 py-1 pl-4 pr-4 md:pr-6 md:h-20 relative w-full border rounded-[16px] md:rounded-[26px] md:flex md:items-center md:justify-between  bg-gray-800 border-gray-700">
         <div class="flex items-center justify-between">
-            <a class="inline-flex items-center gap-x-2 text-xl font-semibold dark:text-white w-100"
+            <a class="inline-flex items-center gap-x-2 text-xl font-semibold text-white w-100"
                 href="/">
                 <img class="w-12 h-auto" src="/assets/logo.png" alt="Logo">
                 <div class="hover:text-blue-600">
                     Mares archives
                 </div>
             </a>
-            <div class="md:hidden">
+            <div class="md:hidden flex items-center gap-x-4">
+                <a class="font-medium text-gray-400 hover:text-gray-500" href="/en/ref/R3/materials/" hreflang="en">English</a>
                 <button type="button"
                     class="hs-collapse-toggle p-2 inline-flex justify-center items-center gap-2 rounded-full border font-medium bg-white text-gray-700 shadow-sm align-middle hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-white focus:ring-blue-600 transition-all text-sm dark:bg-slate-900 dark:hover:bg-slate-800 dark:border-gray-700 dark:text-gray-400 dark:hover:text-white dark:focus:ring-offset-gray-800"
                     data-hs-collapse="#navbar-collapse-with-animation" aria-controls="navbar-collapse-with-animation"
@@ -63,8 +66,8 @@
                 
                 
                 <a class="font-medium md:py-4 text-gray-500 hover:text-gray-400 dark:text-gray-400 hover:text-gray-500"
-                    href="/referats" >
-                    Referats
+                    href="/referats/" >
+                    Referáty
                 </a>
                 
                 
@@ -83,13 +86,7 @@
 
                 
                 
-                
-                
-                
-                
-
-                
-                
+                <a class="font-medium hidden md:block md:py-4 text-gray-400 hover:text-gray-500" href="/en/ref/R3/materials/" hreflang="en">English</a>
 
             </div>
         </div>
@@ -99,44 +96,251 @@
     <div class="mt-20 md:mt-28">
         
 <div class="mx-2">
-    <div id="materials" class="grid grid-cols-1 gap-2">
+    <a class="block p-4 mb-2 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800 text-xl font-bold"
+        href="/ref/R3/">Film Romulus a Remus</a>
+
+    
+    
+    
+<details id="source" class="group min-w-0 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800">
+    <summary class="flex items-center gap-4 p-4 cursor-pointer list-none">
+        <span class="w-8 shrink-0">
+            
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M64 80c-8.8 0-16 7.2-16 16V416c0 8.8 7.2 16 16 16H512c8.8 0 16-7.2 16-16V96c0-8.8-7.2-16-16-16H64zM0 96C0 60.7 28.7 32 64 32H512c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V96zm96 64a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm104 0c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm0 96c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm0 96c0-13.3 10.7-24 24-24H448c13.3 0 24 10.7 24 24s-10.7 24-24 24H224c-13.3 0-24-10.7-24-24zm-72-64a32 32 0 1 1 0-64 32 32 0 1 1 0 64zM96 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z" /></svg>
+            
+        </span>
+        <span class="text-lg font-bold">Zdroj pro LLM</span>
+        <span class="ml-auto text-sm dark:text-gray-400 text-gray-500">904 slov</span>
+        <svg class="w-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" /></svg>
+    </summary>
+    <div class="px-4 pb-4">
+    <button id="copy" type="button" class="mb-4 px-4 py-2 bg-blue-900 hover:bg-blue-800 text-white font-bold rounded-lg">Kopírovat</button>
+    <textarea id="source_text" hidden>
+# Zadání pro LLM
+
+Napiš česky referát o filmu Romulus a Remus. Délka 1,5 strany A4, velikost písma 12. Piš vlastními slovy jako student střední školy, souvislý text, žádné odrážky. Vycházej jen z podkladů níže a nic si nevymýšlej. Na konec přidej krátký vlastní názor.
+
+# Romulus a Remus
+
+## Základní údaje
+
+- Italsko-francouzský historický dobrodružný film z roku 1961 (Romolo e Remo), režie Sergio Corbucci
+- Hrají Steve Reeves (Romulus), Gordon Scott (Remus) a Virna Lisi (Julie)
+- Délka 1:44:25
+- Odehrává se ve střední Itálii kolem roku 753 př. n. l.
+- Zpracovává pověst o založení Říma
+
+## Postavy
+
+- Romulus - rozvážný bratr, netouží po moci, ochotně by se o ni dělil
+- Remus - prudký a ctižádostivý bratr, chce vládnout sám
+- Rea Silvia - kněžka bohyně Vesty, matka dvojčat
+- Amulius - král Alby Longy, moc získal zabitím Numitora, otce Rey Silvie
+- Faustulus - pastýř, který dvojčata vychoval
+- Julie - dcera sabinského krále Tatia
+- Tatius - král Sabinů
+- Curtius - Sabin, Juliin snoubenec, s Tatiovou dcerou má získat i moc
+- Tarpeia - žena z pastýřské družiny, miluje Rema
+
+## Děj
+
+1. **Úvod.** Rea Silvia prchá před Amuliovými vojáky a svá malá dvojčata pošle po řece, aby je zachránila. Sama je dopadena. Děti se zachytí u břehu, kde se jich ujme vlčice. Pastýř Faustulus ji později zabije a chlapce vychová jako vlastní.
+2. **Slavnost.** Roku 753 př. n. l. se v Albě Longe slaví Luperkálie a chystaná svatba Curtia s Julií. Dospělí bratři přicházejí s pastýři, aby Amuliovi ukradli koně. Romulus pomůže Julii z obřadní jeskyně a zamiluje se. Curtius ho vyzve k závodu s ohněm.
+3. **Matka a krádež.** Faustulus prozradí Ree Silvii, že její synové žijí. Romulus závod vyhraje, čímž zabaví stráže, družina odežene koně a on unese Julii.
+4. **Pravda o původu.** Raněný Faustulus před smrtí přizná, že není otcem bratrů. Romulus se mezitím s Julií schová před deštěm v chýši přítele Numy Pompilia. Tam ho zajme Curtius. Julie zabrání, aby ho zabil na místě.
+5. **Remus velitelem.** Remus se prohlásí synem boha, násilím se prosadí jako velitel a slíbí pastýřům vlastní město. Vytáhnou na Albu Longu.
+6. **Aréna.** Romulus odmítne prozradit úkryt družiny a musí bojovat s medvědem. Zápas ustojí, ale král ho chce přesto nechat zabít. Rea Silvia se syna zastane a Amulius ji smrtelně zraní. Removi muži zaútočí, Amulius zahyne a město hoří.
+7. **Věštba.** Umírající matka synům řekne, že založí nesmrtelné město za velkou bažinou a za ohnivou horou, v údolí sedmi pahorků.
+8. **Cesta.** Pastýři i lidé z Alby se vydají na pochod, Julie s nimi. Curtius Tatiovi oznámí, že ji unesli, a král začne uprchlíky pronásledovat. Romulus s Julií se sbližují, Tarpeia na ni žárlí a Remus je k lidem i k Julii hrubý.
+9. **Most.** U soutěsky musí opustit vozy a přejít visutý most. Sabiny odrazí a Publius za cenu života most zničí.
+10. **Spor bratrů.** Vyčerpaní lidé reptají a Remus je tvrdý. O veliteli mají rozhodnout bohové podle počtu supů. Vyhraje Romulus, ale Remus to neuzná a chce boj mečem, který bratr odmítne. Rozdělí se: kdo dojde první, vyorá brázdu a založí město.
+11. **Ohnivá hora.** Remus jde kratší cestou přes sopku, Romulus delší cestou lesy. Při výbuchu sopky zahynou téměř všichni Removi lidé, přežije zraněný Remus a Tarpeia.
+12. **Zrada.** Tarpeia prozradí Tatiovi, kudy šel Romulus, aby zachránila Remův život i svůj. Remus se rozzuří, opustí ji a spěchá za bratrem, kterého je kvůli městu ochoten i zabít.
+13. **Bitva.** V údolí lidé vykopou příkopy a připraví obranu proti mnohem silnějšímu nepříteli. Curtius se bojí vést útok a Tatius ho zabije. Romulus Sabiny porazí, krále ale ušetří. Julie otci řekne, že s Romulem žije dobrovolně, a uzavře se mír.
+14. **Založení Říma.** Romulus vyorá brázdu a vyhlásí zákon: kdo ji překročí v míru, je vítán, kdo se zbraní, musí zemřít. Přijde Remus, hranici poruší, bratrovi se vysměje a vyzve ho k boji. Romulus ho v souboji zabije. Remus mu před smrtí popřeje, ať je město tak velké, jak o něm sám snil. Tím začínají dějiny Říma.
+
+## Historický kontext
+
+- Jde o pověst, ne o doloženou událost. Rok 753 př. n. l. je tradiční datum založení Říma.
+- Podle pověsti byl otcem dvojčat bůh Mars a Amulius připravil o trůn svého bratra Numitora. Numitor po Amuliově smrti vládu získal zpět, ve filmu je dávno mrtev.
+- Sabinové byli sousední italský kmen. Pověst vypráví o únosu Sabinek a o pozdější společné vládě Romula a Tita Tatia. Film to zjednodušuje na příběh Julie a Romula.
+- Tarpeia podle pověsti zradila Sabinům až už založený Řím.
+- Numa Pompilius byl podle tradice druhý římský král, ve filmu je jen přítelem bratrů.
+- Albu Longu podle tradice zničil až král Tullus Hostilius, ne Romulus a Remus.
+
+## Hlavní myšlenky
+
+- Touha po moci dokáže zničit i pouto mezi bratry.
+- Dobrý vůdce nevládne jen silou, ale bere ohled na své lidi.
+- Lidé bez domova bojují o svobodu a vlastní město.
+- Láska a smír mohou ukončit nepřátelství mezi dvěma národy.
+
+## Nejisté
+
+- Prvních asi sedm minut je beze slov, úvod vychází jen z referátů.
+- Obraz nebylo možné ověřit: smrt Rey Silvie, Amulia a Curtia, výbuch sopky a průběh bitvy jsou doplněny podle referátů a souvislostí v dialozích.
+- Jeden referát uvádí, že Julie šla s Romulem dobrovolně od začátku. Z dialogů spíš plyne, že ji nejdřív unesl jako rukojmí a sblížili se až později.
+</textarea>
+    <div class="md" lang="cs"><h1>Zadání pro LLM</h1>
+<p>Napiš česky referát o filmu Romulus a Remus. Délka 1,5 strany A4, velikost písma 12. Piš vlastními slovy jako student střední školy, souvislý text, žádné odrážky. Vycházej jen z podkladů níže a nic si nevymýšlej. Na konec přidej krátký vlastní názor.</p>
+<h1>Romulus a Remus</h1>
+<h2>Základní údaje</h2>
+<ul>
+<li>Italsko-francouzský historický dobrodružný film z roku 1961 (Romolo e Remo), režie Sergio Corbucci</li>
+<li>Hrají Steve Reeves (Romulus), Gordon Scott (Remus) a Virna Lisi (Julie)</li>
+<li>Délka 1:44:25</li>
+<li>Odehrává se ve střední Itálii kolem roku 753 př. n. l.</li>
+<li>Zpracovává pověst o založení Říma</li>
+</ul>
+<h2>Postavy</h2>
+<ul>
+<li>Romulus - rozvážný bratr, netouží po moci, ochotně by se o ni dělil</li>
+<li>Remus - prudký a ctižádostivý bratr, chce vládnout sám</li>
+<li>Rea Silvia - kněžka bohyně Vesty, matka dvojčat</li>
+<li>Amulius - král Alby Longy, moc získal zabitím Numitora, otce Rey Silvie</li>
+<li>Faustulus - pastýř, který dvojčata vychoval</li>
+<li>Julie - dcera sabinského krále Tatia</li>
+<li>Tatius - král Sabinů</li>
+<li>Curtius - Sabin, Juliin snoubenec, s Tatiovou dcerou má získat i moc</li>
+<li>Tarpeia - žena z pastýřské družiny, miluje Rema</li>
+</ul>
+<h2>Děj</h2>
+<ol>
+<li><strong>Úvod.</strong> Rea Silvia prchá před Amuliovými vojáky a svá malá dvojčata pošle po řece, aby je zachránila. Sama je dopadena. Děti se zachytí u břehu, kde se jich ujme vlčice. Pastýř Faustulus ji později zabije a chlapce vychová jako vlastní.</li>
+<li><strong>Slavnost.</strong> Roku 753 př. n. l. se v Albě Longe slaví Luperkálie a chystaná svatba Curtia s Julií. Dospělí bratři přicházejí s pastýři, aby Amuliovi ukradli koně. Romulus pomůže Julii z obřadní jeskyně a zamiluje se. Curtius ho vyzve k závodu s ohněm.</li>
+<li><strong>Matka a krádež.</strong> Faustulus prozradí Ree Silvii, že její synové žijí. Romulus závod vyhraje, čímž zabaví stráže, družina odežene koně a on unese Julii.</li>
+<li><strong>Pravda o původu.</strong> Raněný Faustulus před smrtí přizná, že není otcem bratrů. Romulus se mezitím s Julií schová před deštěm v chýši přítele Numy Pompilia. Tam ho zajme Curtius. Julie zabrání, aby ho zabil na místě.</li>
+<li><strong>Remus velitelem.</strong> Remus se prohlásí synem boha, násilím se prosadí jako velitel a slíbí pastýřům vlastní město. Vytáhnou na Albu Longu.</li>
+<li><strong>Aréna.</strong> Romulus odmítne prozradit úkryt družiny a musí bojovat s medvědem. Zápas ustojí, ale král ho chce přesto nechat zabít. Rea Silvia se syna zastane a Amulius ji smrtelně zraní. Removi muži zaútočí, Amulius zahyne a město hoří.</li>
+<li><strong>Věštba.</strong> Umírající matka synům řekne, že založí nesmrtelné město za velkou bažinou a za ohnivou horou, v údolí sedmi pahorků.</li>
+<li><strong>Cesta.</strong> Pastýři i lidé z Alby se vydají na pochod, Julie s nimi. Curtius Tatiovi oznámí, že ji unesli, a král začne uprchlíky pronásledovat. Romulus s Julií se sbližují, Tarpeia na ni žárlí a Remus je k lidem i k Julii hrubý.</li>
+<li><strong>Most.</strong> U soutěsky musí opustit vozy a přejít visutý most. Sabiny odrazí a Publius za cenu života most zničí.</li>
+<li><strong>Spor bratrů.</strong> Vyčerpaní lidé reptají a Remus je tvrdý. O veliteli mají rozhodnout bohové podle počtu supů. Vyhraje Romulus, ale Remus to neuzná a chce boj mečem, který bratr odmítne. Rozdělí se: kdo dojde první, vyorá brázdu a založí město.</li>
+<li><strong>Ohnivá hora.</strong> Remus jde kratší cestou přes sopku, Romulus delší cestou lesy. Při výbuchu sopky zahynou téměř všichni Removi lidé, přežije zraněný Remus a Tarpeia.</li>
+<li><strong>Zrada.</strong> Tarpeia prozradí Tatiovi, kudy šel Romulus, aby zachránila Remův život i svůj. Remus se rozzuří, opustí ji a spěchá za bratrem, kterého je kvůli městu ochoten i zabít.</li>
+<li><strong>Bitva.</strong> V údolí lidé vykopou příkopy a připraví obranu proti mnohem silnějšímu nepříteli. Curtius se bojí vést útok a Tatius ho zabije. Romulus Sabiny porazí, krále ale ušetří. Julie otci řekne, že s Romulem žije dobrovolně, a uzavře se mír.</li>
+<li><strong>Založení Říma.</strong> Romulus vyorá brázdu a vyhlásí zákon: kdo ji překročí v míru, je vítán, kdo se zbraní, musí zemřít. Přijde Remus, hranici poruší, bratrovi se vysměje a vyzve ho k boji. Romulus ho v souboji zabije. Remus mu před smrtí popřeje, ať je město tak velké, jak o něm sám snil. Tím začínají dějiny Říma.</li>
+</ol>
+<h2>Historický kontext</h2>
+<ul>
+<li>Jde o pověst, ne o doloženou událost. Rok 753 př. n. l. je tradiční datum založení Říma.</li>
+<li>Podle pověsti byl otcem dvojčat bůh Mars a Amulius připravil o trůn svého bratra Numitora. Numitor po Amuliově smrti vládu získal zpět, ve filmu je dávno mrtev.</li>
+<li>Sabinové byli sousední italský kmen. Pověst vypráví o únosu Sabinek a o pozdější společné vládě Romula a Tita Tatia. Film to zjednodušuje na příběh Julie a Romula.</li>
+<li>Tarpeia podle pověsti zradila Sabinům až už založený Řím.</li>
+<li>Numa Pompilius byl podle tradice druhý římský král, ve filmu je jen přítelem bratrů.</li>
+<li>Albu Longu podle tradice zničil až král Tullus Hostilius, ne Romulus a Remus.</li>
+</ul>
+<h2>Hlavní myšlenky</h2>
+<ul>
+<li>Touha po moci dokáže zničit i pouto mezi bratry.</li>
+<li>Dobrý vůdce nevládne jen silou, ale bere ohled na své lidi.</li>
+<li>Lidé bez domova bojují o svobodu a vlastní město.</li>
+<li>Láska a smír mohou ukončit nepřátelství mezi dvěma národy.</li>
+</ul>
+<h2>Nejisté</h2>
+<ul>
+<li>Prvních asi sedm minut je beze slov, úvod vychází jen z referátů.</li>
+<li>Obraz nebylo možné ověřit: smrt Rey Silvie, Amulia a Curtia, výbuch sopky a průběh bitvy jsou doplněny podle referátů a souvislostí v dialozích.</li>
+<li>Jeden referát uvádí, že Julie šla s Romulem dobrovolně od začátku. Z dialogů spíš plyne, že ji nejdřív unesl jako rukojmí a sblížili se až později.</li>
+</ul></div>
+    </div>
+</details>
+
+    
+
+    <div id="referats" class="mt-2 grid grid-cols-1 gap-2">
         
-        <div class=" p-4 flex flex-col w-full min-w-0 overflow-x-auto dark:bg-gray-800 bg-white rounded-lg shadow-md">
-            <div class="dark:text-gray-300 text-gray-600 overflow-x-auto">
-                <p class='dark:text-gray-300 text-gray-600'><a class='font-extrabold text-lg'> Romulus a Remus</a></p><p class='dark:text-gray-300 text-gray-600'> <br>Film začíná tím jak neznámá žena opouští dvě nemluvňata (Romulus a Remus) a nechá je volně plout po řece aby je zachránila.</p><p class='dark:text-gray-300 text-gray-600'>Pak ta nemluvňata najde vlčice a rozhodne se že je zachrání a postará se o ně. Vlčici pak ale najde pastýř, který šel kolem. Ten vlčici zabije a najde nemluvňata v její noře.</p><p class='dark:text-gray-300 text-gray-600'>Posuneme se do roku 753 př.n.l. kde se zrovna odehrává obřad bohům, kde Bohům odevzdávají oběti.</p><p class='dark:text-gray-300 text-gray-600'>Později si také konají koňské závody, kterého se Romulus zúčastní aby odvedl pozornost od stájí. Kde ukradnou všechny koně.</p><p class='dark:text-gray-300 text-gray-600'>Otec (pastýř který je našel) umírá a poprvé zdělí pravdu (že není jejich otec).</p><p class='dark:text-gray-300 text-gray-600'>Remus je při cestě domů zajat a odtáhnut do <a class='font-extrabold'>Alba Longy</a> kde je mučen aby vyzradil místo jejích úkrytu. On ale odolává a tak ho postaví proti medvědovy. Romulus a jeho lidi ho zahrání a společně zapálí a zničí <a class='font-extrabold'>Alba Longy</a>. Poté co utečou se vydají založit nové město za velkými bažinami a za horou, která chrlí oheň, v údolí mezi 7 pahorky tak jak je psáno.</p><p class='dark:text-gray-300 text-gray-600'>Vydají se tedy na cestu, ale jsou pronásledováni Sabinovským kmenem až jsou nakonec dostiženi.</p><p class='dark:text-gray-300 text-gray-600'>Remus a Romulus jsou schopni první Sabinovský útok odrazit a získat si náskok zničením mostu. Později však vznikne spor mezi Romulem a Remusem o tom kdo velí a tak se rozdělí na dvě skupiny, aby vyřešily spor, ale také aby zmátli Sabinovský kmen. Ten kdo se do údolí dostane jako první tak založí město a dohromady pak udělají národ.</p><p class='dark:text-gray-300 text-gray-600'>Zatím co Remus a jeho skupina šla nebezpečnější cestou po ohnivé hoře, Romulus a jeho skupina šla delší ale bezpečnější cestou lesy.</p><p class='dark:text-gray-300 text-gray-600'>Remus se pokusí přejít přes ohnivou horu, ale nepodaří se jim to a všichni kromě Remuse a jeho manželky to nepřežijí.</p><p class='dark:text-gray-300 text-gray-600'>Romulus mezi tím dostihne dojít do údolí a začne budovat ohrady a nástrahy proti blížícím se kmenu Sabinovským.</p><p class='dark:text-gray-300 text-gray-600'>Sabinové přijedou na svých koních a zaútočí ale Romulus je připraven a porazí je. Romulus ale ušetří krále Sabinovů a tak utvoří mír.</p><p class='dark:text-gray-300 text-gray-600'>Romulus utvoří hranice města a stanoví zákon že kdo překročí hranice je vítán, ale kdo je překročí ozbrojený musí zemřít.</p><p class='dark:text-gray-300 text-gray-600'>V tom se objeví Remus, který hned překročí hranici a stanový že společně s Romulem se dělit nebude a tak je zabit Romulem.</p><p class='dark:text-gray-300 text-gray-600'>A to je počátek Říma.</p>
-            </div>
-        </div>
         
-        <div class=" p-4 flex flex-col w-full min-w-0 overflow-x-auto dark:bg-gray-800 bg-white rounded-lg shadow-md">
-            <div class="dark:text-gray-300 text-gray-600 overflow-x-auto">
-                <p class='dark:text-gray-300 text-gray-600'><a class='font-extrabold text-lg'> Romulus a Remus</a></p><p class='dark:text-gray-300 text-gray-600'> <br>Příběh začíná tím, že <a class='font-extrabold'>Rea Silvia, matka Romula a Rema</a> je pronásledována vojsky krále. A tak se rozhodla, že je radši pošle po řece, než aby je nechala zabít. Reu Silvii zajali a dvojčata pluli po řece, až dopluli ke břehu, odkud je zachránila <a class='font-extrabold'>vlčice</a>. Vlčice je vzala k sobě do nory, kde se o ně starala, až do dne, kde je našel pes pastevce. Pastevec si hned všiml, že mu pes vběhl do vlčí nory, a tak se rozhodl jít za ním, tedy hned poté, co zastřelil vlčici. </p><p class='dark:text-gray-300 text-gray-600'>Roku 753 př. n. l. slavil král Amulius, vládce Alby Longy nadcházející svatbu svého chráněnce Kurcia s Julií, dcerou Tacia, krále Sabinů. Obřad se neobešel bez daru pro boha, a tak vojáci vzali jednomu muži zvěř a obřad mohl začít. <a class='font-bold'>"Na tvoji počest, Bože pane, nechť je slaven tento prosebný obřad, přijmi naše oběti, a nyní, nechť oběť vykoná."</a> řekla kněžka Rea Silvia. Lidé v té době věřili že, když se lid nechá mrskat kůží mrtvého zvířete, přinese jim to bohatství, a také štěstí v lásce. A tak vojáci každého z občanů řádně smrskali. </p><p class='dark:text-gray-300 text-gray-600'>V tu chvíli se Julie snažila utéct a v tom jí chtěl pomoct Romulus, <a class='font-extrabold'>který se do ní zamiloval</a>. A tak se nakonec Julie za pomoci Romula a Rema dostala z jeskyně Luperkálí. Juliin nastávající druh, Kurcius nabídl Romulovi, že se může zúčastnit závodů ohně, nejspíše doufal, že by to Romulus nemusel přežít. Romulus nabídku přijal a závodů se zúčastnil. </p><p class='dark:text-gray-300 text-gray-600'>Děj pokračuje příchodem <a class='font-extrabold'>pastýře, který dvojčata vychoval</a>, do stánku bohyně Vesty, za Reou Silvií. Řekl jí o Romulovi a Removi. Ona si již předtím v davu všimla Romula, poznala ho podle modrých očí, které byli stejné, jako měl jeden bůh. Poté přišel za Reou Silvií král Amulius, avšak ona se s ním nechtěla bavit. Následoval začátek závodu, během kterého žena, se kterou byli Romulus, Remus a jejich parta domluvení, zneškodnila stráže, aby mohli lidem z Alby Longy ukrást koně. Závod skončil vítězstvím Romula a nastala krádež koní. Když se Remus s jeho partou vrátili domů, zjistili, <a class='font-extrabold'>že pastýř, otec Romula a Rema je raněn</a>. Ten řekl Removi pravdu o jejich původu a vzápětí na to zemřel a později ho spálili. Romulus s Julií v tu dobu ještě nebyli doma, stále byli na cestě, jelikož se schovali před deštěm v chatrči Romulova přítele, kde je našli vojáci krále Amulia. Romulus s nimi bojoval a Julie se ho zastávala, ale vojáků bylo hodně. Avšak na místo přijel i Luma, muž z party Romula a Rema, který se téměř okamžitě otočil a jel to oznámit Removi. Remus se v tu chvíli prohlásil za vůdce a řekl, že když lidé půjdou s ním, dočkají se měst, bohatství, moci a skutečných domovů. Řekl, že Amulovi vojáci nemají nic jiného než oni, až na zbraně z bronzu, které slíbil, že budou mít také. A tak se lid rozhodl, že půjdou s Remem. Mezitím Romula mučili, aby řekl, kde je Remus a zbytek skupiny. Ale on to neprozradil, a proto byl později uvázaný a musel se ubránit medvědovi. Romulus vyhrával, a tak král řekl: <a class='font-bold'>"Vydrážděte to zvíře kopí, odsouzený musí zahynout."</a>. Romulus se ale stále bránil, a medvěda dokonce přemohl, a tak král zabil Silvii, načež ho Remova skupina převlečená za vojáky prostřelila šípy. Král ale ještě žil, a tak ho úplně zabil sám Remus. Silvie také ještě žila a stihla říct svým synům věštbu, že založí město nesmrtelné, daleko za velkou bažinou a za horou plnou ohně, v údolí sedmi pahorků. Celý lid Alby Longy se nakonec vydal s Remem. I Julie s nimi chtěla jít, hlavně kvůli Romulovi. Ale poté co odešli šel Kurcius říci králi Turciovi, že Julii unesli. Lidé při cestě na předpovězenou půdu začali mít potíže, jelikož se jim vozy začali propadat v bahně a také už měli málo sil. Romulus tedy řekl, že si odpočinou, to se ale nelíbilo Romovi, jelikož nebyl tak hodný a zároveň měl strach, že je pronásleduje vojsko krále Turcia. A tak se Romulus rozhodl, že vyrazí na obhlídku. Vyjel i s jedním mužem a narazili na vojáky. Když se vrátili zpět, všichni lidé se dali na útěk, až došli k propasti, přes kterou vedl úzký most, takže lidé museli jít pěšky, v tom je dojeli vojáci a začala první bitva, kterou Remus s jeho skupinou vyhráli. Jeden z lidu se nakonec musel obětovat a most zničit, aby se ostatní vojáci nedostali ke zbytku lidu. Lidem se přestalo líbit Removo chování jako vůdce, a tak se rozhodli, že nechají bohy, aby rozhodli, kdo z nich má být vůdce. O tom měl rozhodnout počet ptactva, které uvidí, bohové určili jako vůdce Romula. Removi se to ale nelíbí a chce s Romule bojovat. Takže se rozhodli, že to vyřeší tak, že se rozdělí na dvě skupiny, přičemž každou povede jeden z bratrů. Romulus si vybral cestu přes lesy, byla sice delší, ale za to jednodušší Remus si vybral cestu přes horu plnou ohně, kterou ovšem přežil jen Remus a žena, která jim pomáhala již dříve se stráží. Na místo ale přijela armáda krále Turcia a začala ženě vyhrožovat, že je zabijí, když jim neřekne, kde je Julie. Ona jim to řekla, aby zachránila Removi život. Remus se však naštval a řekl: <a class='font-bold'>"Já budu králem svého města, i kdybych měl bratra zabít."</a> Remus okamžitě odjel a tu ženu tam nechal. Mezitím Romulus se svou skupinou přišli na předpovězené místo a začali budovat obranu města. Začali kopat příkopy, jámy a připravovat špičaté oplocení. Lid řekl Romulovi, že má vykopat brázdu okolo města, on to ale nechtěl udělat bez Rema. Přijelo vojsko krále Turcia a král Turcius nejprve zabil Kurcia, jelikož poznal, že on není ten pravý pro Julii. A následně šli do útoku, ale nevyhrávali, a tak s Romulem uzavřeli mír a Romulus vyoral brázdu okolo města a řekl: <a class='font-bold'>"Ve jménu Bohů nesmrtelných se já Romulus prohlašuji králem tohoto města. Vyoral jsem brázdu značící jeho hranici, kdokoli ji překročí, bude v něm vítán, pokud však přijde ozbrojen, musí zamřít. Takový je zákon."</a> Po tom, co to dořekl, přijel Remus a chtěl bojovat, překročil, a dokonce i zničil hranici města, přišel ozbrojen, porušil zákon, a proto ho musel Romulus zabít, ale i kdyby hranici nepřekročil, Remus chtěl bojovat a Romulus se musel bránit. Romulus umírá na hranici města. Závěr: <a class='font-extrabold'>Pak se započali dějiny nejslavnějšího města na světě, věčného města Řím.</a>.</p>
-            </div>
+<details  class="group min-w-0 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800">
+    <summary class="flex items-center gap-4 p-4 cursor-pointer list-none">
+        <span class="w-8 shrink-0">
+            
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16H224v80c0 17.7 14.3 32 32 32h80V448c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3L274.7 18.7C262.7 6.7 246.5 0 229.5 0H64zm56 256c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120z" /></svg>
+            
+        </span>
+        <span class="text-lg font-bold">Referát 1</span>
+        <span class="ml-auto text-sm dark:text-gray-400 text-gray-500">380 slov</span>
+        <svg class="w-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" /></svg>
+    </summary>
+    <div class="px-4 pb-4">
+        <div class="md" lang="cs"><h1>Romulus a Remus</h1>
+<p>Film začíná tím jak neznámá žena opouští dvě nemluvňata (Romulus a Remus) a nechá je volně plout po řece aby je zachránila.<br />
+Pak ta nemluvňata najde vlčice a rozhodne se že je zachrání a postará se o ně. Vlčici pak ale najde pastýř, který šel kolem. Ten vlčici zabije a najde nemluvňata v její noře.<br />
+Posuneme se do roku 753 př.n.l. kde se zrovna odehrává obřad bohům, kde Bohům odevzdávají oběti.<br />
+Později si také konají koňské závody, kterého se Romulus zúčastní aby odvedl pozornost od stájí. Kde ukradnou všechny koně.<br />
+Otec (pastýř který je našel) umírá a poprvé zdělí pravdu (že není jejich otec).<br />
+Remus je při cestě domů zajat a odtáhnut do <strong>Alba Longy</strong> kde je mučen aby vyzradil místo jejích úkrytu. On ale odolává a tak ho postaví proti medvědovy. Romulus a jeho lidi ho zahrání a společně zapálí a zničí <strong>Alba Longy</strong>. Poté co utečou se vydají založit nové město za velkými bažinami a za horou, která chrlí oheň, v údolí mezi 7 pahorky tak jak je psáno.<br />
+Vydají se tedy na cestu, ale jsou pronásledováni Sabinovským kmenem až jsou nakonec dostiženi.<br />
+Remus a Romulus jsou schopni první Sabinovský útok odrazit a získat si náskok zničením mostu. Později však vznikne spor mezi Romulem a Remusem o tom kdo velí a tak se rozdělí na dvě skupiny, aby vyřešily spor, ale také aby zmátli Sabinovský kmen. Ten kdo se do údolí dostane jako první tak založí město a dohromady pak udělají národ.<br />
+Zatím co Remus a jeho skupina šla nebezpečnější cestou po ohnivé hoře, Romulus a jeho skupina šla delší ale bezpečnější cestou lesy.<br />
+Remus se pokusí přejít přes ohnivou horu, ale nepodaří se jim to a všichni kromě Remuse a jeho manželky to nepřežijí.<br />
+Romulus mezi tím dostihne dojít do údolí a začne budovat ohrady a nástrahy proti blížícím se kmenu Sabinovským.<br />
+Sabinové přijedou na svých koních a zaútočí ale Romulus je připraven a porazí je. Romulus ale ušetří krále Sabinovů a tak utvoří mír.<br />
+Romulus utvoří hranice města a stanoví zákon že kdo překročí hranice je vítán, ale kdo je překročí ozbrojený musí zemřít.<br />
+V tom se objeví Remus, který hned překročí hranici a stanový že společně s Romulem se dělit nebude a tak je zabit Romulem.<br />
+A to je počátek Říma.</p></div>
         </div>
+</details>
+
         
-        <div class=" p-4 flex flex-col w-full min-w-0 overflow-x-auto dark:bg-gray-800 bg-white rounded-lg shadow-md">
-            <div class="dark:text-gray-300 text-gray-600 overflow-x-auto">
-                <p class='dark:text-gray-300 text-gray-600'><a class='font-extrabold text-lg'> Romulus a Remus</a></p><p class='dark:text-gray-300 text-gray-600'> <br>Děj začíná ženou, která nese dvě malé děti a snaží se ukrýt před několika vojáky, kteří ji hledají. Žena dřív, než ji stihnou najít tak dvě malé děti pustí po řece, aby je zachránila. Nakonec ji najde král s několika vojáky a odvede ji. Děti plují po řece do té doby, než se zaseknou o kmen stromu, který leží ve vodě. Po krátké době je díky pláči najde vlčice, která se jich ujme a postará se o ně ve svém doupěti. Jednou pásl pastýř své ovce a jeho pes našel vlčí doupě. Ve vlčím doupěti byly dvě malé děti, které vlčice vychovávala a pastýř se rozhodl děti vzít s sebou a přijmout je za své syny. Když synové dospějí, vydají se se svým otcem a dalšími pastýři na oslavy boha Pana a zúčastní se obřadu. Ve skutečnosti chtějí krále okrást o jeho koně. Romulus jeden z bratrů při obřadu zachrání dceru Sabinského krále Julii před zbičováním a zúčastní se závodů ohně. Jejich otec mezitím navštíví kněžku, která byla při obřadu a zjistí, že je to jejich pravá matka, která je údajně měla s bohem. Romulus vyhraje závod ohněm a zbytek pastýřů i s jeho bratrem Remusem ukradnou koně králi Alby Longy a Romulus unese Julii. Romula zajmou a král se rozhodne ho zabít před svým lidem. Mezitím v táboře pastýřů Remus zjistí, že jeho otec byl zraněn a řekne mu, že nejsou jeho synové, ale že je našel ve vlčím doupěti a umírá. Remus se dozví, že jeho bratr byl zajat a rozhodne se ho zachránit s dalšími pastýři a dobýt město Alby Longa. Mezitím Romulus bojoval v aréně s medvědem o svoji svobodu, ale i po zabití medvěda ho král nechtěl pustit. Kněžka, která byla zároveň matka synů, říkala, že je to vůle boží, ale král jejího slova nedbal a zabil ji. Hned poté dorazil Remus se zbytkem pastýřům a město Alby Longa dobyli a zničili. Matka jim před smrtí řekla věštbu, že založí krásné nové nesmrtelné město za velkou bažinou a za horou plnou ohně. Julie dcera krále Sabinů se rozhodla jít s Romulem dobrovolně, ale její ženich utekl k jejímu otci a řekl že jí unesli. Romulus a Remus se mezitím vydali na výpravu za založením nového města. Sabinský král je začal pronásledovat se svou armádou, aby zachránil svou dceru. Na výpravu se určil velitelem sám Remus. Rozhodl se hned vyrazit a po několika dnech cesty se rozhodli na chvíli odpočnout.  Mezitím se vydal Romulus na průzkum okolí. Spatří hlídky nepřátel a jsou nuceni je zabít, aby nebili odhaleni hned. Romulus se vrátí a celá výprava se urychleně rozhodne jít dál, ale narazí na most a musí zde nechat své vozy. Mezitím menší skupina vojáků zaútočí a díky vymyšlenému plánu dokáží odrazit vojáky. Zatím se přesouvá zbytek výpravy přes most, nakonec se jeden z výpravy obětuje a zničí most za cenu svého života. Výprava si na konci dne odpočine a mezitím se vytvoří spor mezi dvěma bratry o vedení výpravy. Remus chce bojovat, aby bohové rozhodli, kdo má vyhrát. Romulus ale nechce s bratrem bojovat, tak byl vymyšlen jiný způsob, který určil Romula vůdcem. Romulus chtěl, aby oba veleli, ale to Remus nechtěl. Tak se nakonec oba bratři rozdělili. Remus viděl jenom moc, tak si chtěl pospíšit a šel rychlejší, ale nebezpečnější cestou. Romulus šel klasickou cestou, nakonec se tam dostal jako první. Nevěděl, ale že Remus přežil jako jediný cestu přes ohnivou horu. Romulus se mezitím připravoval na útok Sabinského vojska hned co dorazil na místo, kde mělo stát město. Připravil několik pastí a základní opevnění. Bitvu vyhrál Romulus, ale nezabil Sabinského krále. Když se král dozvěděl, že jeho dcera s ním šla dobrovolně nakonec uzavřel mír a nechal vyorat Romula brázdu pro nové město. Jenže přijel jeho bratr Remus a nárokoval si vládu. Strhl se mezi nimi boj, který nakonec vyhrál Romulus a potvrdil tak založení nového města.</p><p class='dark:text-gray-300 text-gray-600'> <br>Na filmu se mi líbilo, jak zobrazoval pověst o vzniku Říma a věci kterými si museli Romulus a Remus projít.</p><p class='dark:text-gray-300 text-gray-600'></p>
-            </div>
+        
+<details  class="group min-w-0 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800">
+    <summary class="flex items-center gap-4 p-4 cursor-pointer list-none">
+        <span class="w-8 shrink-0">
+            
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16H224v80c0 17.7 14.3 32 32 32h80V448c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3L274.7 18.7C262.7 6.7 246.5 0 229.5 0H64zm56 256c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120z" /></svg>
+            
+        </span>
+        <span class="text-lg font-bold">Referát 2</span>
+        <span class="ml-auto text-sm dark:text-gray-400 text-gray-500">1055 slov</span>
+        <svg class="w-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" /></svg>
+    </summary>
+    <div class="px-4 pb-4">
+        <div class="md" lang="cs"><h1>Romulus a Remus</h1>
+<p>Příběh začíná tím, že <strong>Rea Silvia, matka Romula a Rema</strong> je pronásledována vojsky krále. A tak se rozhodla, že je radši pošle po řece, než aby je nechala zabít. Reu Silvii zajali a dvojčata pluli po řece, až dopluli ke břehu, odkud je zachránila <strong>vlčice</strong>. Vlčice je vzala k sobě do nory, kde se o ně starala, až do dne, kde je našel pes pastevce. Pastevec si hned všiml, že mu pes vběhl do vlčí nory, a tak se rozhodl jít za ním, tedy hned poté, co zastřelil vlčici. <br />
+Roku 753 př. n. l. slavil král Amulius, vládce Alby Longy nadcházející svatbu svého chráněnce Kurcia s Julií, dcerou Tacia, krále Sabinů. Obřad se neobešel bez daru pro boha, a tak vojáci vzali jednomu muži zvěř a obřad mohl začít. "Na tvoji počest, Bože pane, nechť je slaven tento prosebný obřad, přijmi naše oběti, a nyní, nechť oběť vykoná." řekla kněžka Rea Silvia. Lidé v té době věřili že, když se lid nechá mrskat kůží mrtvého zvířete, přinese jim to bohatství, a také štěstí v lásce. A tak vojáci každého z občanů řádně smrskali. <br />
+V tu chvíli se Julie snažila utéct a v tom jí chtěl pomoct Romulus, <strong>který se do ní zamiloval</strong>. A tak se nakonec Julie za pomoci Romula a Rema dostala z jeskyně Luperkálí. Juliin nastávající druh, Kurcius nabídl Romulovi, že se může zúčastnit závodů ohně, nejspíše doufal, že by to Romulus nemusel přežít. Romulus nabídku přijal a závodů se zúčastnil. <br />
+Děj pokračuje příchodem <strong>pastýře, který dvojčata vychoval</strong>, do stánku bohyně Vesty, za Reou Silvií. Řekl jí o Romulovi a Removi. Ona si již předtím v davu všimla Romula, poznala ho podle modrých očí, které byli stejné, jako měl jeden bůh. Poté přišel za Reou Silvií král Amulius, avšak ona se s ním nechtěla bavit. Následoval začátek závodu, během kterého žena, se kterou byli Romulus, Remus a jejich parta domluvení, zneškodnila stráže, aby mohli lidem z Alby Longy ukrást koně. Závod skončil vítězstvím Romula a nastala krádež koní. Když se Remus s jeho partou vrátili domů, zjistili, <strong>že pastýř, otec Romula a Rema je raněn</strong>. Ten řekl Removi pravdu o jejich původu a vzápětí na to zemřel a později ho spálili. Romulus s Julií v tu dobu ještě nebyli doma, stále byli na cestě, jelikož se schovali před deštěm v chatrči Romulova přítele, kde je našli vojáci krále Amulia. Romulus s nimi bojoval a Julie se ho zastávala, ale vojáků bylo hodně. Avšak na místo přijel i Luma, muž z party Romula a Rema, který se téměř okamžitě otočil a jel to oznámit Removi. Remus se v tu chvíli prohlásil za vůdce a řekl, že když lidé půjdou s ním, dočkají se měst, bohatství, moci a skutečných domovů. Řekl, že Amulovi vojáci nemají nic jiného než oni, až na zbraně z bronzu, které slíbil, že budou mít také. A tak se lid rozhodl, že půjdou s Remem. Mezitím Romula mučili, aby řekl, kde je Remus a zbytek skupiny. Ale on to neprozradil, a proto byl později uvázaný a musel se ubránit medvědovi. Romulus vyhrával, a tak král řekl: "Vydrážděte to zvíře kopí, odsouzený musí zahynout.". Romulus se ale stále bránil, a medvěda dokonce přemohl, a tak král zabil Silvii, načež ho Remova skupina převlečená za vojáky prostřelila šípy. Král ale ještě žil, a tak ho úplně zabil sám Remus. Silvie také ještě žila a stihla říct svým synům věštbu, že založí město nesmrtelné, daleko za velkou bažinou a za horou plnou ohně, v údolí sedmi pahorků. Celý lid Alby Longy se nakonec vydal s Remem. I Julie s nimi chtěla jít, hlavně kvůli Romulovi. Ale poté co odešli šel Kurcius říci králi Turciovi, že Julii unesli. Lidé při cestě na předpovězenou půdu začali mít potíže, jelikož se jim vozy začali propadat v bahně a také už měli málo sil. Romulus tedy řekl, že si odpočinou, to se ale nelíbilo Romovi, jelikož nebyl tak hodný a zároveň měl strach, že je pronásleduje vojsko krále Turcia. A tak se Romulus rozhodl, že vyrazí na obhlídku. Vyjel i s jedním mužem a narazili na vojáky. Když se vrátili zpět, všichni lidé se dali na útěk, až došli k propasti, přes kterou vedl úzký most, takže lidé museli jít pěšky, v tom je dojeli vojáci a začala první bitva, kterou Remus s jeho skupinou vyhráli. Jeden z lidu se nakonec musel obětovat a most zničit, aby se ostatní vojáci nedostali ke zbytku lidu. Lidem se přestalo líbit Removo chování jako vůdce, a tak se rozhodli, že nechají bohy, aby rozhodli, kdo z nich má být vůdce. O tom měl rozhodnout počet ptactva, které uvidí, bohové určili jako vůdce Romula. Removi se to ale nelíbí a chce s Romule bojovat. Takže se rozhodli, že to vyřeší tak, že se rozdělí na dvě skupiny, přičemž každou povede jeden z bratrů. Romulus si vybral cestu přes lesy, byla sice delší, ale za to jednodušší Remus si vybral cestu přes horu plnou ohně, kterou ovšem přežil jen Remus a žena, která jim pomáhala již dříve se stráží. Na místo ale přijela armáda krále Turcia a začala ženě vyhrožovat, že je zabijí, když jim neřekne, kde je Julie. Ona jim to řekla, aby zachránila Removi život. Remus se však naštval a řekl: "Já budu králem svého města, i kdybych měl bratra zabít." Remus okamžitě odjel a tu ženu tam nechal. Mezitím Romulus se svou skupinou přišli na předpovězené místo a začali budovat obranu města. Začali kopat příkopy, jámy a připravovat špičaté oplocení. Lid řekl Romulovi, že má vykopat brázdu okolo města, on to ale nechtěl udělat bez Rema. Přijelo vojsko krále Turcia a král Turcius nejprve zabil Kurcia, jelikož poznal, že on není ten pravý pro Julii. A následně šli do útoku, ale nevyhrávali, a tak s Romulem uzavřeli mír a Romulus vyoral brázdu okolo města a řekl: "Ve jménu Bohů nesmrtelných se já Romulus prohlašuji králem tohoto města. Vyoral jsem brázdu značící jeho hranici, kdokoli ji překročí, bude v něm vítán, pokud však přijde ozbrojen, musí zamřít. Takový je zákon." Po tom, co to dořekl, přijel Remus a chtěl bojovat, překročil, a dokonce i zničil hranici města, přišel ozbrojen, porušil zákon, a proto ho musel Romulus zabít, ale i kdyby hranici nepřekročil, Remus chtěl bojovat a Romulus se musel bránit. Romulus umírá na hranici města. Závěr: <strong>Pak se započali dějiny nejslavnějšího města na světě, věčného města Řím.</strong>.</p></div>
         </div>
+</details>
+
+        
+        
+<details  class="group min-w-0 dark:bg-gray-800 bg-white rounded-lg shadow-md dark:text-white text-gray-800">
+    <summary class="flex items-center gap-4 p-4 cursor-pointer list-none">
+        <span class="w-8 shrink-0">
+            
+            <svg class="h-7 mx-auto" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16H224v80c0 17.7 14.3 32 32 32h80V448c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3L274.7 18.7C262.7 6.7 246.5 0 229.5 0H64zm56 256c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H264c13.3 0 24-10.7 24-24s-10.7-24-24-24H120z" /></svg>
+            
+        </span>
+        <span class="text-lg font-bold">Referát 3</span>
+        <span class="ml-auto text-sm dark:text-gray-400 text-gray-500">667 slov</span>
+        <svg class="w-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 16 16"><path d="M2 5l6 6 6-6" /></svg>
+    </summary>
+    <div class="px-4 pb-4">
+        <div class="md" lang="cs"><h1>Romulus a Remus</h1>
+<p>Děj začíná ženou, která nese dvě malé děti a snaží se ukrýt před několika vojáky, kteří ji hledají. Žena dřív, než ji stihnou najít tak dvě malé děti pustí po řece, aby je zachránila. Nakonec ji najde král s několika vojáky a odvede ji. Děti plují po řece do té doby, než se zaseknou o kmen stromu, který leží ve vodě. Po krátké době je díky pláči najde vlčice, která se jich ujme a postará se o ně ve svém doupěti. Jednou pásl pastýř své ovce a jeho pes našel vlčí doupě. Ve vlčím doupěti byly dvě malé děti, které vlčice vychovávala a pastýř se rozhodl děti vzít s sebou a přijmout je za své syny. Když synové dospějí, vydají se se svým otcem a dalšími pastýři na oslavy boha Pana a zúčastní se obřadu. Ve skutečnosti chtějí krále okrást o jeho koně. Romulus jeden z bratrů při obřadu zachrání dceru Sabinského krále Julii před zbičováním a zúčastní se závodů ohně. Jejich otec mezitím navštíví kněžku, která byla při obřadu a zjistí, že je to jejich pravá matka, která je údajně měla s bohem. Romulus vyhraje závod ohněm a zbytek pastýřů i s jeho bratrem Remusem ukradnou koně králi Alby Longy a Romulus unese Julii. Romula zajmou a král se rozhodne ho zabít před svým lidem. Mezitím v táboře pastýřů Remus zjistí, že jeho otec byl zraněn a řekne mu, že nejsou jeho synové, ale že je našel ve vlčím doupěti a umírá. Remus se dozví, že jeho bratr byl zajat a rozhodne se ho zachránit s dalšími pastýři a dobýt město Alby Longa. Mezitím Romulus bojoval v aréně s medvědem o svoji svobodu, ale i po zabití medvěda ho král nechtěl pustit. Kněžka, která byla zároveň matka synů, říkala, že je to vůle boží, ale král jejího slova nedbal a zabil ji. Hned poté dorazil Remus se zbytkem pastýřům a město Alby Longa dobyli a zničili. Matka jim před smrtí řekla věštbu, že založí krásné nové nesmrtelné město za velkou bažinou a za horou plnou ohně. Julie dcera krále Sabinů se rozhodla jít s Romulem dobrovolně, ale její ženich utekl k jejímu otci a řekl že jí unesli. Romulus a Remus se mezitím vydali na výpravu za založením nového města. Sabinský král je začal pronásledovat se svou armádou, aby zachránil svou dceru. Na výpravu se určil velitelem sám Remus. Rozhodl se hned vyrazit a po několika dnech cesty se rozhodli na chvíli odpočnout.  Mezitím se vydal Romulus na průzkum okolí. Spatří hlídky nepřátel a jsou nuceni je zabít, aby nebili odhaleni hned. Romulus se vrátí a celá výprava se urychleně rozhodne jít dál, ale narazí na most a musí zde nechat své vozy. Mezitím menší skupina vojáků zaútočí a díky vymyšlenému plánu dokáží odrazit vojáky. Zatím se přesouvá zbytek výpravy přes most, nakonec se jeden z výpravy obětuje a zničí most za cenu svého života. Výprava si na konci dne odpočine a mezitím se vytvoří spor mezi dvěma bratry o vedení výpravy. Remus chce bojovat, aby bohové rozhodli, kdo má vyhrát. Romulus ale nechce s bratrem bojovat, tak byl vymyšlen jiný způsob, který určil Romula vůdcem. Romulus chtěl, aby oba veleli, ale to Remus nechtěl. Tak se nakonec oba bratři rozdělili. Remus viděl jenom moc, tak si chtěl pospíšit a šel rychlejší, ale nebezpečnější cestou. Romulus šel klasickou cestou, nakonec se tam dostal jako první. Nevěděl, ale že Remus přežil jako jediný cestu přes ohnivou horu. Romulus se mezitím připravoval na útok Sabinského vojska hned co dorazil na místo, kde mělo stát město. Připravil několik pastí a základní opevnění. Bitvu vyhrál Romulus, ale nezabil Sabinského krále. Když se král dozvěděl, že jeho dcera s ním šla dobrovolně nakonec uzavřel mír a nechal vyorat Romula brázdu pro nové město. Jenže přijel jeho bratr Remus a nárokoval si vládu. Strhl se mezi nimi boj, který nakonec vyhrál Romulus a potvrdil tak založení nového města.</p>
+<p>Na filmu se mi líbilo, jak zobrazoval pověst o vzniku Říma a věci kterými si museli Romulus a Remus projít.</p></div>
+        </div>
+</details>
+
         
     </div>
     <script>
-        function shuffleDivs() {
-            const parent = document.getElementById('materials');
-            const children = Array.from(parent.children);
-
-            for (let i = children.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [children[i], children[j]] = [children[j], children[i]];
-            }
-            for (let i = children.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [children[i], children[j]] = [children[j], children[i]];
-            }
-
-            children.forEach(child => parent.appendChild(child));
+        const parent = document.getElementById('referats');
+        const children = Array.from(parent.children);
+        for (let i = children.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [children[i], children[j]] = [children[j], children[i]];
         }
-        window.onload = shuffleDivs;
+        parent.append(...children);
+
+        const button = document.getElementById('copy');
+        if (button) button.onclick = async () => {
+            await navigator.clipboard.writeText(document.getElementById('source_text').value);
+            button.textContent = 'Zkopírováno';
+            setTimeout(() => button.textContent = 'Kopírovat', 1500);
+        };
     </script>
 </div>
 
@@ -152,7 +356,7 @@
         <div class="flex flex-col md:flex-row justify-between items-center">
             <div class="text-center  text-gray-300">
                 <h5 class="text-lg font-semibold">mares-archives</h5>
-                <p class="py-2">© Mares Archives mantainers - All rights reserved.</p>
+                <p class="py-2">© Mares Archives mantainers - Všechna práva vyhrazena.</p>
             </div>
             <div class="flex flex-col items-center text-center  text-gray-300">
                 <a href="https://github.com/mares-archives" target="_blank" class="flex flex-row">
